@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --color-deep: #0a2540;
+  --color-mid: #1a5276;
+  --color-accent: #2e86c1;
+  --color-light-blue: #aed6f1;
+  --color-white: #ffffff;
+  --color-off-white: #f4f8fb;
+  --color-text: #1c2833;
+  --color-muted: #5d6d7e;
+  --color-success: #1e8449;
+}
+
+@theme {
+  --color-deep: #0a2540;
+  --color-mid: #1a5276;
+  --color-accent: #2e86c1;
+  --color-lblue: #aed6f1;
+  --color-offwhite: #f4f8fb;
+  --color-text: #1c2833;
+  --color-muted: #5d6d7e;
+  --color-success: #1e8449;
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-montserrat);
+  --shadow-soft: 0 2px 12px rgba(10, 37, 64, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  margin: 0;
+  background: var(--color-white);
+  color: var(--color-text);
+  font-family: var(--font-inter), Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-montserrat), Arial, sans-serif;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.6;
+  }
+  100% {
+    transform: scale(2.5);
+    opacity: 0;
+  }
+}
+
+.ripple {
+  animation: ripple 3s ease-out infinite;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .ripple {
+    animation: none;
+  }
+}

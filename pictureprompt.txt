@@ -1,0 +1,179 @@
+LD Fugtteknik image generation prompts
+=====================================
+
+Save generated final images in:
+public/images/generated/
+
+Recommended filenames:
+1. hero-pumpehus-water-pipes.jpg
+2. fugtcheck-technician-measuring.jpg
+3. komplet-anlaeg-pumpehus-pipes.jpg
+4. roerforing-air-distribution-pipes.jpg
+5. om-os-technician-installation.jpg
+
+Global style direction for all images
+-------------------------------------
+Create a coherent professional photo set for ldfugtteknik.dk, a Danish moisture-control service for small and medium-sized waterworks.
+
+Overall visual language:
+- Photorealistic, premium commercial/editorial photography.
+- Danish waterworks, pump house, utility, and technical service context.
+- Calm, trustworthy, precise, clean, technical.
+- Modern blue water-inspired color mood: deep navy, steel blue, clean white, light cool highlights.
+- Realistic industrial surfaces: stainless steel, galvanized pipes, valves, insulation, concrete floors, painted technical rooms, wall-mounted sensors.
+- Natural professional lighting with subtle cinematic polish, not overly dramatic.
+- No text, no signs, no labels, no watermarks, no logos, no visible brand names.
+- No stock-photo smiles, no staged advertising poses, no messy clutter.
+- No flooding, no dramatic leaks, no unsafe electrical work, no dirty contaminated water.
+- If people appear, make them professional technicians in neutral workwear without visible logos. Faces can be turned away, partially obscured, or naturally out of focus.
+- Images should feel like they belong to one website and one company.
+
+General negative prompt for every image:
+Avoid cartoon style, illustration, CGI look, exaggerated HDR, fisheye distortion, extreme blur, low-resolution detail, random text, fake UI overlays, logos, brand labels, watermark, messy workshop clutter, oil refinery, chemical plant, sewage facility, flooding, sparks, fire, dramatic disaster scene, unsafe wiring, dirty mold closeups, smiling stock-photo models looking into camera.
+
+
+1. Hero background
+------------------
+Target filename:
+public/images/generated/hero-pumpehus-water-pipes.jpg
+
+Website placement:
+Full-screen hero background with dark blue overlay and white text on top.
+
+Recommended generation size:
+3840x2160, landscape, 16:9.
+
+Prompt:
+Use case: ads-marketing
+Asset type: website hero background for a Danish waterworks moisture-control company
+Primary request: Create a high-end photorealistic wide-angle photo of an empty Danish waterworks pump house with clean stainless steel water pipes, valves, flanges, and technical installations, presented as a calm and trustworthy industrial environment.
+Scene/backdrop: Modern small-to-medium waterworks pump room in Denmark, clean concrete floor, organized pipework, subtle control cabinets in the background, no readable labels.
+Subject: Cold water pipes and valves as the main visual subject, with the feeling that condensation risk is being professionally managed.
+Style/medium: Premium commercial architectural-industrial photography, realistic lens rendering, professional color grading.
+Composition/framing: Wide 16:9 composition, pipes leading diagonally through the scene, strong depth, clear subject on the right and center, enough darker negative space on the left and upper middle for website headline text. No people in this image.
+Lighting/mood: Cool blue technical lighting mixed with soft natural highlights, calm, precise, clean, slightly cinematic but realistic.
+Color palette: Deep navy shadows, steel blue reflections, clean whites, muted grey concrete, small cool highlights.
+Materials/textures: Stainless steel, brushed metal, clean painted walls, concrete, rubber seals, valve handles.
+Constraints: No text, no logos, no readable labels, no watermarks. Must remain readable under a dark navy gradient overlay. Make it feel like a real Danish waterworks, not an oil refinery or chemical factory.
+Avoid: Busy clutter, yellow warning-heavy industrial plant, dramatic leaks, flooding, people posing, fantasy lighting, fake labels.
+
+
+2. Fugtcheck section image
+--------------------------
+Target filename:
+public/images/generated/fugtcheck-technician-measuring.jpg
+
+Website placement:
+Two-column image next to "Fugtcheck Vandvaerk".
+
+Recommended generation size:
+2400x1600, landscape, 3:2.
+
+Prompt:
+Use case: photorealistic-natural
+Asset type: website section photo for professional moisture inspection
+Primary request: Create a professional photorealistic photo of a technician performing a moisture and temperature inspection inside a clean Danish waterworks pump room.
+Scene/backdrop: Compact waterworks technical room with stainless steel pipes, valves, filters, and a neat control area in the background.
+Subject: Technician in neutral navy or charcoal workwear using a handheld meter or thermal/moisture measuring device close to a cold water pipe or valve. The device should look professional but have no readable brand or screen text.
+Style/medium: Realistic editorial service photography, premium trade-business visual style.
+Composition/framing: Medium shot, 3:2 landscape. Technician positioned slightly left, measuring device and pipe in sharp focus, background softly blurred. Hands, meter, and pipe surface should be visually clear. Face should be turned away or partially out of frame to avoid a staged portrait feel.
+Lighting/mood: Soft practical room lighting with cool blue highlights, calm and methodical, clean and trustworthy.
+Color palette: Steel blue, navy workwear, white and grey room surfaces, small green or blue indicator lights without readable text.
+Materials/textures: Metal pipe surfaces, valves, condensation-resistant surfaces, realistic gloves, handheld measuring equipment.
+Constraints: No visible company logos, no readable text, no watermark. The photo must communicate measurement, documentation, and technical care.
+Avoid: Smiling stock model facing camera, dirty mold closeups, dramatic water damage, chaotic workshop, construction-site dust, fake sci-fi scanner, unsafe electrical panels.
+
+
+3. Komplet Anlaeg section image
+-------------------------------
+Target filename:
+public/images/generated/komplet-anlaeg-pumpehus-pipes.jpg
+
+Website placement:
+Two-column image next to "Komplet affugtningsanlaeg".
+
+Recommended generation size:
+2400x1600, landscape, 3:2.
+
+Prompt:
+Use case: photorealistic-natural
+Asset type: website section photo for complete dehumidification installation in a waterworks
+Primary request: Create a premium photorealistic photo of a clean waterworks pump house showing an orderly complete technical installation with water pipes, valves, sensors, and subtle dehumidification or air-distribution equipment.
+Scene/backdrop: Danish waterworks pump room, neat and professional, with stainless steel pipe runs, pressure tanks or filters, wall-mounted technical components, and clean cable routing.
+Subject: The installed system should feel complete and well-engineered: pipework, valves, possible ducting or a compact wall-mounted dehumidification unit, and sensors placed logically around the room.
+Style/medium: Commercial technical photography, realistic, high detail, no staged advertising exaggeration.
+Composition/framing: 3:2 landscape, slightly wider than normal lens, strong clean lines from pipes, balanced composition with the main pipe and valve assembly in the foreground and technical equipment in the midground.
+Lighting/mood: Bright but controlled professional lighting, clean highlights on metal, calm blue-grey tone, dependable and precise.
+Color palette: White technical room, steel, navy shadows, blue accents, muted grey floor.
+Materials/textures: Brushed stainless steel, painted metal, plastic sensor housings, concrete floor, pipe insulation where appropriate.
+Constraints: No visible brands, no readable labels, no text overlays, no people required. Must look like drinking-water infrastructure, not sewage, oil, gas, or chemical processing.
+Avoid: Messy cables, rust-heavy decay, dramatic leaks, oversized factory scale, unrealistic machinery, warning signs with text, logo marks.
+
+
+4. Roerfoering and air distribution section image
+-------------------------------------------------
+Target filename:
+public/images/generated/roerforing-air-distribution-pipes.jpg
+
+Website placement:
+Dark section image next to "En affugter virker kun der, hvor luften kommer frem".
+
+Recommended generation size:
+2400x1600, landscape, 3:2.
+
+Prompt:
+Use case: photorealistic-natural
+Asset type: website section photo showing air distribution and pipe routing
+Primary request: Create a high-quality photorealistic industrial photo focused on professional air distribution around cold water pipes in a waterworks room.
+Scene/backdrop: Clean Danish waterworks technical room with exposed metal pipework, ducts, diffusers or small air outlets, valves, and corners where airflow matters.
+Subject: Carefully planned ducting or air tubes directing dry air toward cold pipe runs and valves, with water pipes and air distribution shown together in a believable installation.
+Style/medium: Premium industrial service photography, realistic, technical, disciplined.
+Composition/framing: 3:2 landscape. Strong diagonal or horizontal pipe routing, air duct or outlet visible in the foreground or midground, deep navy shadow areas suitable for use in a dark website section. No human subject.
+Lighting/mood: Moody but clean technical lighting, cool blue highlights, controlled contrast, professional and serious without feeling gloomy.
+Color palette: Deep blue shadows, brushed steel, light grey walls, cool white highlights.
+Materials/textures: Metal ducts, stainless steel pipes, matte painted surfaces, valve handles, clean fasteners, insulation.
+Constraints: No readable text, no labels, no logos, no watermark. Must clearly communicate airflow and routing, not just random industrial pipes.
+Avoid: Oil refinery scale, dirty factory, steam clouds, heavy rust, dramatic smoke, unsafe electrical work, bright warning clutter, fantasy sci-fi vents.
+
+
+5. Om Os section image
+----------------------
+Target filename:
+public/images/generated/om-os-technician-installation.jpg
+
+Website placement:
+Two-column image next to "LD Fugtteknik" company/about section.
+
+Recommended generation size:
+2400x1600, landscape, 3:2.
+
+Prompt:
+Use case: photorealistic-natural
+Asset type: website about-section photo for a Danish technical service company
+Primary request: Create a professional photorealistic photo of a technician working carefully on a waterworks moisture-control or pipe installation.
+Scene/backdrop: Clean small waterworks pump room or technical service room in Denmark, with stainless water pipes, valves, sensors, and tidy installation details.
+Subject: A skilled technician in neutral workwear adjusting or installing a sensor, duct, bracket, pipe fitting, or control component. The technician should appear competent and focused, not posing for the camera.
+Style/medium: Authentic editorial trade photography with premium professional polish.
+Composition/framing: 3:2 landscape, technician in the left or center third, hands and technical task clearly visible, background pipework softly blurred but recognizable. Natural candid angle, no direct eye contact with the camera.
+Lighting/mood: Warm-neutral work light mixed with cool blue technical highlights, calm, trustworthy, human but not salesy.
+Color palette: Navy or charcoal workwear, steel, white walls, muted blue accents, natural skin tones if visible.
+Materials/textures: Work gloves, metal tools, clean pipework, sensor housing, brackets, cable glands, painted surfaces.
+Constraints: No visible logos, no readable text, no watermark. Make it feel like real skilled craft and documentation before recommendation.
+Avoid: Big posed smile, hardhat stock-photo cliche, messy workshop, construction dust, unsafe wiring, sparks, dramatic repair emergency, branded tools or clothing.
+
+
+Insertion notes for later
+-------------------------
+After generating and placing the files in public/images/generated/, replace the Unsplash URLs in these components:
+- components/Hero.tsx
+- components/Fugtcheck.tsx
+- components/KompletAnlaeg.tsx
+- components/Roerforing.tsx
+- components/OmOs.tsx
+
+For local public images in Next.js, use paths like:
+/images/generated/hero-pumpehus-water-pipes.jpg
+/images/generated/fugtcheck-technician-measuring.jpg
+/images/generated/komplet-anlaeg-pumpehus-pipes.jpg
+/images/generated/roerforing-air-distribution-pipes.jpg
+/images/generated/om-os-technician-installation.jpg
